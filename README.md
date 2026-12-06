@@ -33,6 +33,12 @@
       </a>
     </td>
     <td align="center" width="160">
+      <a href="https://www.credly.com/badges/ba924f99-d5d8-46e3-9b20-b0d38336d58e/public_url" target="_blank" rel="noopener noreferrer">
+        <img src="https://images.credly.com/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob" alt="Claude Certified Developer - Professional" width="120" height="120" border="0" /><br />
+        <sub><strong><font color="white">Claude Certified Developer &ndash; Professional</font></strong></sub>
+      </a>
+    </td>
+    <td align="center" width="160">
       <a href="https://www.credly.com/badges/b3a2565b-e9de-4b2f-985e-4f6183df7db9/public_url" target="_blank" rel="noopener noreferrer">
         <img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer - Foundations" width="120" height="120" border="0" /><br />
         <sub><strong><font color="white">Claude Certified Developer &ndash; Foundations</font></strong></sub>
