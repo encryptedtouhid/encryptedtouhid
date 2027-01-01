@@ -3,7 +3,7 @@
 
   # Khaled Md Tuhidul Hossain
 
-  **Software Engineer | Microservices & Cloud Architect | AI/ML Enthusiast**
+  **Lead Software Engineer | Forward Deployed Engineer l Claude Certified Architect | Generative AI, LLM, RAG & AI Agents | Agentic Platforms | Machine Learning & MLOps | DevOps | AWS, GCP, Azure**
 
   Specializing in Gen AI, LLM & RAG implementations with expertise in MLOps and DevOps
 
